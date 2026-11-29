@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-11-29T13:25:48.908383+00:00",
+  "fecha": "2026-11-29T22:41:40.132590+00:00",
   "por_fuente": {
     "ScienceDaily · Fitness": 15,
     "ScienceDaily · Nutrición": 15,
@@ -23,23 +23,23 @@
     "Google News (IT)": 15,
     "Google News (PT)": 15
   },
-  "noticias_en_archivo": 3692,
-  "noticias_publicadas": 3604,
+  "noticias_en_archivo": 3718,
+  "noticias_publicadas": 3630,
   "descartadas_por_ia": 88,
   "procesadas_con_ia_ahora": 0,
   "ia_activada": true,
   "errores_ia": [
-    "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChXJ2snP37GiWD4TYjXoL'}",
-    "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChXJ2uJQe88uPFRoZoG9K'}",
-    "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChXJ2vhkezc9SnpPiRhRy'}"
+    "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChY2RTcrq561nQAeRQY8s'}",
+    "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChY2RVH51vVuBEwmsPsGJ'}",
+    "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChY2RWr5n2hqn2iidBGHi'}"
   ],
   "fichas_descartadas_por_cifras": [
     "01f46b24"
   ],
-  "traducidas_ahora": 27,
-  "pendientes": 3277,
+  "traducidas_ahora": 26,
+  "pendientes": 3303,
   "traducidas_por_servicio": {
-    "google": 11,
+    "google": 12,
     "mymemory": 0
   },
   "errores_de_traduccion": []
