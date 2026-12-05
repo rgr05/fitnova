@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-05T07:48:57.411338+00:00",
+  "fecha": "2026-12-05T17:14:55.994864+00:00",
   "por_fuente": {
     "ScienceDaily · Fitness": 15,
     "ScienceDaily · Nutrición": 15,
@@ -23,21 +23,21 @@
     "Google News (IT)": 15,
     "Google News (PT)": 15
   },
-  "noticias_en_archivo": 4121,
-  "noticias_publicadas": 4033,
+  "noticias_en_archivo": 4138,
+  "noticias_publicadas": 4050,
   "descartadas_por_ia": 88,
   "procesadas_con_ia_ahora": 0,
   "ia_activada": true,
   "errores_ia": [
-    "AuthenticationError: 401 invalid x-api-key (request_id: req_011ChiDCaFfjgADATMNbxKS5, path: /v1/messages, type: authentication_error)",
-    "AuthenticationError: 401 invalid x-api-key (request_id: req_011ChiDCbutX62mXwRexAJ7b, path: /v1/messages, type: authentication_error)",
-    "AuthenticationError: 401 invalid x-api-key (request_id: req_011ChiDCdV8vstUe3g7ugyc2, path: /v1/messages, type: authentication_error)"
+    "AuthenticationError: 401 invalid x-api-key (request_id: req_011ChixMSLSHuJYkS8RjMTsN, path: /v1/messages, type: authentication_error)",
+    "AuthenticationError: 401 invalid x-api-key (request_id: req_011ChixMU1PQmMHNpA4mrexu, path: /v1/messages, type: authentication_error)",
+    "AuthenticationError: 401 invalid x-api-key (request_id: req_011ChixMcmVoTFgjHZSjFyKK, path: /v1/messages, type: authentication_error)"
   ],
   "fichas_descartadas_por_cifras": [
     "01f46b24"
   ],
-  "traducidas_ahora": 19,
-  "pendientes": 3706,
+  "traducidas_ahora": 17,
+  "pendientes": 3723,
   "traducidas_por_servicio": {
     "google": 11,
     "mymemory": 0
